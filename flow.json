@@ -1,0 +1,6 @@
+{
+  "fetch": {"cmd": "echo PASS fetch inputs"},
+  "build_a": {"cmd": "echo PASS build a", "deps": ["fetch"]},
+  "build_b": {"cmd": "echo PASS build b", "deps": ["fetch"]},
+  "verify": {"cmd": "echo PASS verify a and b", "deps": ["build_a", "build_b"]}
+}
